@@ -1,0 +1,33 @@
+1. Main Algorithm
+1. START
+2. Declare an adjacency matrix adj[10][10], stack stk[100], visited array visited[100] and required variables.
+3. Initialize top = -1.
+4. Read the number of vertices n.
+5. Read the adjacency matrix of the graph.
+6. Read the starting vertex start.
+7. Call DFS_NON_RECURSIVE(adj, start, n).
+8. STOP
+2. Algorithm: PUSH(val)
+1. Increment top by 1.
+2. Insert the given value into stk[top].
+3. Return.
+3. Algorithm: POP()
+1. Check whether top == -1.
+2. If true, return -1.
+3. Otherwise:
+   - Return stk[top].
+   - Decrement top by 1.
+4. Algorithm: DFS_NON_RECURSIVE(adj, start, n)
+1. Insert the starting vertex into the stack by calling PUSH(start).
+2. Mark the starting vertex as visited by setting visited[start] = 1.
+3. Display "DFS Traversal (non-recursive)".
+4. Repeat while top != -1:
+   - Remove the top element from the stack by calling POP() and store it in current.
+   - Display current.
+   - Traverse all vertices from i = n-1 down to 0.
+   - Check whether adj[current][i] == 1 and visited[i] == 0.
+   - If both conditions are true:
+     1. Insert vertex i into the stack by calling PUSH(i).
+     2. Mark vertex i as visited by setting visited[i] = 1.
+5. Continue until the stack becomes empty.
+6. Return.
