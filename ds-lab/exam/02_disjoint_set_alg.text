@@ -1,0 +1,35 @@
+1. START
+
+2. Declare a global array parent[MAX] and define MAX = 100.
+
+3. Initialize the number of elements n = 10.
+
+4. Initialize(n):
+- Repeat for i = 0 to n-1.
+- Set parent[i] = i.
+- This makes each element a separate set.
+5. Find(x):
+- Check whether x != parent[x].
+- If true, update x = parent[x].
+- Repeat until x == parent[x].
+- Return x as the representative of the set.
+6. Union_Set(x, y):
+- Find the representative of x and store it in rootX.
+- Find the representative of y and store it in rootY.
+- If rootX != rootY, set parent[rootX] = rootY.
+7. Call union_set(1, 2) to combine the sets containing elements 1 and 2.
+
+8. Call union_set(3, 4) to combine the sets containing elements 3 and 4.
+
+9. Call union_set(2, 3) to combine the sets containing elements 2 and 3.
+
+10. Connected(x, y):
+- Find the representative of x.
+- Find the representative of y.
+- If both representatives are equal, return 1 (connected).
+- Otherwise, return 0 (not connected).
+11. Check whether elements 1 and 4 are connected and display the result.
+
+12. Check whether elements 1 and 5 are connected and display the result.
+
+13. STOP
