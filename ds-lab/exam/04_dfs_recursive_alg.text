@@ -1,0 +1,17 @@
+1. Main Algorithm
+1. START
+2. Declare an adjacency matrix adj[10][10], a visited array visited[100] and required variables.
+3. Read the number of vertices n.
+4. Read the adjacency matrix of the graph.
+5. Read the starting vertex start.
+6. Display "DFS Traversal (recursive)".
+7. Call DFS_RECURSIVE(adj, start, n).
+8. STOP
+2. Algorithm: DFS_RECURSIVE(adj, current, n)
+1. Mark the current vertex as visited by setting visited[current] = 1.
+2. Display the current vertex.
+3. Repeat for i = 0 to n-1:
+   - Check whether adj[current][i] == 1 and visited[i] == 0.
+   - If both conditions are true:
+     1. Call DFS_RECURSIVE(adj, i, n) to visit the adjacent vertex recursively.
+4. Return to the previous recursive function call when all adjacent vertices have been visited.
