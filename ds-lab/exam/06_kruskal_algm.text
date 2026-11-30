@@ -1,0 +1,44 @@
+Step 1: Start.
+
+Step 2: Read the number of vertices n.
+
+Step 3: Read the cost adjacency matrix of the graph.
+
+Step 4: Replace all zero entries in the cost adjacency matrix with 999 to represent the absence of an edge.
+
+Step 5: Initialize:
+- ne = 1 (edge counter)
+- mincost = 0 (minimum cost)
+- Initialize all elements of parent[] to 0.
+Step 6: Repeat while ne < n:
+1. Set min = 999.
+2. Find the minimum cost edge in the adjacency matrix.
+3. Store its endpoints in a and b, and assign them to u and v.
+4. Find the representatives of both vertices using the find() function:
+   - u = find(u)
+   - v = find(v)
+5. Check whether u and v are different using the uni() function.
+6. If uni(u, v) returns 1:
+   - Select the edge.
+   - Display the edge and its cost.
+   - Increment ne.
+   - Add the edge cost to mincost.
+7. Set cost[a][b] and cost[b][a] to 999 to remove the selected or considered edge from further consideration.
+Step 7: Display the minimum spanning tree cost mincost.
+
+Step 8: Stop.
+
+Algorithm: FIND(i)
+1. Start.
+2. Repeat while parent[i] != 0:
+   - Set i = parent[i].
+3. Return i as the representative of the set.
+4. Stop.
+Algorithm: UNION(i, j)
+1. Start.
+2. If i != j:
+   - Set parent[j] = i.
+   - Return 1.
+3. Otherwise:
+   - Return 0.
+4. Stop.
