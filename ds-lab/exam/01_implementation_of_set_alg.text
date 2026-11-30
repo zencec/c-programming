@@ -1,0 +1,36 @@
+1. START
+
+2. Declare an integer variable i.
+
+3. Initialize the universal set U[5] = {1, 2, 3, 4, 5}.
+
+4. Initialize set A and set B using bit representation:
+- A[5] = {1, 0, 0, 1, 1}
+- B[5] = {0, 1, 1, 1, 0}
+5. Declare arrays uni[5], ints[5], diffA[5], diffB[5], compA[5] and compB[5].
+
+6. Display the universal set U using a loop.
+
+7. Display the elements of set A by checking whether A[i] == 1.
+
+8. Display the elements of set B by checking whether B[i] == 1.
+
+9. Calculate the union of A and B using bitwise OR:
+- uni[i] = A[i] | B[i]
+- Display its bit representation and corresponding set elements.
+10. Calculate the intersection of A and B using bitwise AND:
+- ints[i] = A[i] & B[i]
+- Display its bit representation and corresponding set elements.
+11. Calculate the complement of A:
+- compA[i] = 1 - A[i]
+- Display its bit representation and corresponding set elements.
+12. Calculate the complement of B:
+- compB[i] = 1 - B[i]
+- Display its bit representation and corresponding set elements.
+13. Calculate the difference A - B:
+- diffA[i] = A[i] & compB[i]
+- Display its bit representation and corresponding set elements.
+14. Calculate the difference B - A:
+- diffB[i] = B[i] & compA[i]
+- Display its bit representation and corresponding set elements.
+15. STOP
